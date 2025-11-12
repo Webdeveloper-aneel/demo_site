@@ -1,3 +1,9 @@
+v1.2.60 - 31th October 2025
+- Improvement: Image service updated to detect client browsers located in Russia and serve images via Unsplash to avoid blocked requests.
+
+v1.2.59 - 14th October 2025
+- Improvement: Automatically use Unsplash image engine for Russian users as Pexels is blocked in Russia.
+
 v1.2.58 - 26th September 2025
 - Improvement: Fixed page creation conflict with SureCart plugin during import.
 
